@@ -365,7 +365,7 @@
         "enunciado": "Escreva um programa que receba um valor do tipo float e imprima três informações.",
         "entrada": "Um valor do tipo float.",
         "saida": "O número com 4 casas decimais, o número com 2 casas decimais e o número com 0 casas decimais. Cada uma dessas informações de saída deverá ser impressa em uma linha diferente.",
-        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, leia isto.",
+        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, use especificadores de formato em f-strings do Python (ex.: :.2f, :>5, :04d, :.3E).",
         "dica": "",
         "explicacao": "",
         "exemplos": [
@@ -436,7 +436,7 @@
         "enunciado": "Todo inteiro é politizado, muitos preferem a esquerda, outros à direita...\nDados números inteiros, apresente-os conforme o formato definido abaixo.",
         "entrada": "A entrada consiste de 2 linhas, cada uma contendo 1 número inteiro i1e i2, respectivamente. É garantido que 0< i1 ≤100.000 e que 0< i2 ≤1.000.",
         "saida": "A saída deve ser composta de 5 linhas, cada uma como apresentada a seguir. Atenção às quantidades de dígitos!\na mensagem: \"I1 = i1, I2 = i2\", onde i1e i2 devem ser substituídos por seus respectivos valores;\na mensagem do item 1, mas com o valor i1 com espaçamento de 10 dígitos, justificado à esquerda;\na mensagem do item 1, mas com o valor i2 com espaçamento de 5 dígitos, justificado à direita;\na mensagem do item 2, mas com o valor i2 com espaçamento de 4 dígitos, e preenchimento de zeros; e a mensagem do item 4, mas com o valor i1 com espaçamento de 6 dígitos, e preenchimento de zeros.",
-        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, leia isto.",
+        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, use especificadores de formato em f-strings do Python (ex.: :.2f, :>5, :04d, :.3E).",
         "dica": "",
         "explicacao": "",
         "exemplos": [
@@ -507,7 +507,7 @@
         "enunciado": "Em terra de inteiros, quem é fracionário é Rei!\nDados números reais, apresente-os conforme o formato definido abaixo.",
         "entrada": "A entrada consiste de 2 linhas, a primeira contendo 2 números reais de precisão simples separados por um espaço (f1 e f2), e a segunda contendo 2 números reais de precisão dupla separados por um espaço.",
         "saida": "A saída deve ser composta de 20 linhas, cada uma como apresentada a seguir. Atenção às quantidades de dígitos!\na mensagem: \"F1 = f1, F2 = f2\", onde f1 e f2 devem ser substituídos por seus repectivos valores;\na mensagem: \"D1 = d1, D2 = d2\", onde d1 e d2 devem ser substituídos por seus repectivos valores;\numa linha vazia;\na mensagem do item 1, mas com os valores armazenados apresentados com precisão de 2 casas decimais;\na mensagem do item 2, mas com os valores armazenados apresentados com precisão de 2 casas decimais;\numa linha vazia;\na mensagem do item 1, mas com os valores armazenados apresentados com precisão de 5 casas decimais;\na mensagem do item 2, mas com os valores armazenados apresentados com precisão de 5 casas decimais;\numa linha vazia;\na mensagem do item 1, mas com os valores armazenados apresentados com precisão de 10 casas decimais;\na mensagem do item 2, mas com os valores armazenados apresentados com precisão de 10 casas decimais;\numa linha vazia;\na mensagem do item 1, mas com os valores armazenados apresentados com precisão de 28 casas decimais;\na mensagem do item 2, mas com os valores armazenados apresentados com precisão de 28 casas decimais;\numa linha vazia;\na mensagem do item 1, mas com os valores armazenados apresentados na notação científica e com precisão de 3 casas decimais;\na mensagem do item 2, mas com os valores armazenados apresentados na notação científica e com precisão de 3 casas decimais;\numa linha vazia;\na mensagem do item 1, mas apresentando apenas a parte inteira dos valores armazenados; e\na mensagem do item 2, mas apresentando apenas a parte inteira dos valores armazenados;",
-        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, leia isto.",
+        "observacoes": "A formatação da saída é importante, saiba usar f-string. Para saber como formatar números, use especificadores de formato em f-strings do Python (ex.: :.2f, :>5, :04d, :.3E).",
         "dica": "",
         "explicacao": "",
         "exemplos": [
@@ -577,7 +577,7 @@
         "titulo": "NN",
         "enunciado": "Escreva um programa que recebe um número inteiro de dois dígitos e retorne esse número multiplicado por 100 mais ele mesmo, isto é, um inteiro de quatro dígitos.",
         "entrada": "Um número inteiro x, tal que\n10≤x≤99",
-        "saida": "Um número inteiro y, tal que\n1010≤x<9999",
+        "saida": "Um número inteiro y, tal que\n1010≤y≤9999",
         "observacoes": "Não é necessário validar se os valores de entrada são do tipo definido.",
         "dica": "",
         "explicacao": "No primeiro exemplo a entrada é o número 51. Multiplicando este número uma vez por 100 e somando ele ao resultado da multiplicação a saída é 5151.",
@@ -717,12 +717,12 @@
         "id": "variaveis_expressoes_e_instrucoes_03",
         "conceito": "variaveis, expressoes e instrucoes",
         "titulo": "Expres(u)s(u)ão",
-        "enunciado": "Susu terminou sua tarefa de matemática e para revisar mais um pouco o conteúdo ela resolveu aplicar vários números em uma expressão numérica que ela mesma criou: para cada número x, primeiro multiplica-se x por 2, desse resultado subtrai-se 5 e por último acrescenta-se 2x. Escreva um programa que recebe um inteiro x, o aplica na expressão de Susu e retorna o resultado.",
+        "enunciado": "Susu terminou sua tarefa de matemática e para revisar mais um pouco o conteúdo ela resolveu aplicar vários números em uma expressão numérica que ela mesma criou: para cada número x, primeiro multiplica-se x por 2, desse resultado subtrai-se 5 e por último acrescenta-se 2^x. Escreva um programa que recebe um inteiro x, o aplica na expressão de Susu e retorna o resultado.",
         "entrada": "x, um número inteiro positivo.",
         "saida": "Um número inteiro, o resultado da expressão numérica.",
         "observacoes": "Não é necessário validar se os valores de entrada são do tipo definido.",
         "dica": "",
-        "explicacao": "No primeiro exemplo, como x=7\n, multiplicamos o sete por dois, em seguida subtrai-se cinco desse resultado e por último adiciona-se 2 7:\n14−5+128=137.",
+        "explicacao": "No primeiro exemplo, como x=7\n, multiplicamos o sete por dois, em seguida subtrai-se cinco desse resultado e por último adiciona-se 2^7:\n14−5+128=137.",
         "exemplos": [
             {
                 "entrada": "7",
@@ -7098,7 +7098,7 @@
                 "saida": "APC eh melhor que ISC?\nAPC eh melhor que ISC?"
             },
             {
-                "teste": "JaChegou(7, 'XD orz \\o/ OwO')",
+                "teste": "JaChegou(7, 'XD orz \\\\o/ OwO')",
                 "saida": "XD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO"
             }
         ],
@@ -7112,7 +7112,7 @@
                 "saida": "APC eh melhor que ISC?\nAPC eh melhor que ISC?"
             },
             {
-                "teste": "JaChegou(7, 'XD orz \\o/ OwO')",
+                "teste": "JaChegou(7, 'XD orz \\\\o/ OwO')",
                 "saida": "XD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO\nXD orz \\o/ OwO"
             },
             {
